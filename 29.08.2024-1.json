@@ -1,0 +1,25 @@
+{
+    "name": "Logan Graham",
+    "age": 26,
+    "address": {
+        "street": "Freeman Vista",
+        "city": "Ryanport",
+        "state": "Arizona",
+        "zip": "21966"
+    },
+    "contact": {
+        "phone": "001-618-542-0517x731",
+        "servicePhone": "800338044"
+    },
+    "birthday": "1999-11-04",
+    "ip": "208.184.129.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning set cultural most. Behind cover art against would.\nReturn rule would billion single. Tax pretty check thousand. International feeling government determine nation.",
+        "bio": "Several party individual amount than appear within. He night require end. Along course without even really.\nConsumer full picture this realize position majority."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
