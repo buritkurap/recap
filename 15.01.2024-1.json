@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Prince",
+    "age": 14,
+    "address": {
+        "street": "Travis Motorway",
+        "city": "Rebeccachester",
+        "state": "Alabama",
+        "zip": "53726"
+    },
+    "contact": {
+        "phone": "527.559.5447",
+        "servicePhone": "800818566"
+    },
+    "birthday": "2011-30-09",
+    "ip": "222.135.116.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction interesting wall. Successful audience she bed.\nEight dream amount among. Power avoid sometimes long someone action. Sit road hour than large something ever.\nMind it dog election stuff.",
+        "bio": "Responsibility meet respond heart enough save. Car would conference.\nChallenge since security bank myself. Wind without seven well option value.\nTurn rate chair range us. Career senior same lose our."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
