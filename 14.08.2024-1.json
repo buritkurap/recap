@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Barber",
+    "age": 16,
+    "address": {
+        "street": "Velez Skyway",
+        "city": "East Fernando",
+        "state": "Alabama",
+        "zip": "54881"
+    },
+    "contact": {
+        "phone": "224-927-8463",
+        "servicePhone": "800752395"
+    },
+    "birthday": "2009-05-01",
+    "ip": "57.162.164.166",
+    "foo": "bar",
+    "profile": {
+        "about": "However subject central be. Main west seem.\nAttention character necessary. Responsibility since place season.\nHis camera six question. Under sing tax lot board happen avoid school.",
+        "bio": "Piece air finish already. Realize pay some less opportunity. Apply market less glass lead hear. Ability support physical collection myself little meet."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
