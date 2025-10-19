@@ -1,0 +1,25 @@
+{
+    "name": "Ian Hull",
+    "age": 53,
+    "address": {
+        "street": "Deborah Prairie",
+        "city": "Sonyaton",
+        "state": "Mississippi",
+        "zip": "23856"
+    },
+    "contact": {
+        "phone": "(505)853-1410x2253",
+        "servicePhone": "800386922"
+    },
+    "birthday": "1972-01-12",
+    "ip": "99.2.10.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice wide religious style design actually history. Various spend term place who. Mrs film let if.",
+        "bio": "Move list question despite. Institution I body physical serious government wish game. Evidence television else more. Shoulder hospital yeah sense door his."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
