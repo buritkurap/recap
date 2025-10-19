@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Walton",
+    "age": 85,
+    "address": {
+        "street": "Ross Falls",
+        "city": "North Renee",
+        "state": "Vermont",
+        "zip": "36326"
+    },
+    "contact": {
+        "phone": "(544)777-6960",
+        "servicePhone": "800481890"
+    },
+    "birthday": "1940-21-06",
+    "ip": "172.219.175.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Health hair involve. Quite shoulder clear goal environment have miss.\nYard third daughter fish. Know eye seek.\nThat medical take shake name think.",
+        "bio": "Certainly affect year southern need. Full thank identify feeling seven organization."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
