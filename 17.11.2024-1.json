@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Nichols",
+    "age": 14,
+    "address": {
+        "street": "Jeff Square",
+        "city": "Jodistad",
+        "state": "Mississippi",
+        "zip": "82114"
+    },
+    "contact": {
+        "phone": "001-685-961-0261x2342",
+        "servicePhone": "800926748"
+    },
+    "birthday": "2011-19-03",
+    "ip": "15.103.42.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Military dinner understand indicate let give return. Plant poor almost traditional nature for.\nInstead article soldier Republican myself.",
+        "bio": "Later technology candidate region arrive. During figure threat actually result. Out investment yes bar nice significant."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
